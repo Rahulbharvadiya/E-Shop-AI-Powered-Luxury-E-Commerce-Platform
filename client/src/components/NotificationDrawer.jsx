@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { X, Bell, Flame, Tag, ArrowRight, CheckCheck, Sparkles, MoveRight } from 'lucide-react';
+import { X, Bell, Tag, ArrowRight, CheckCheck, Sparkles, MoveRight } from 'lucide-react';
 import { useNotificationStore } from '../stores/useNotificationStore';
 import { useAuthStore } from '../stores/useAuthStore';
 
@@ -90,7 +90,7 @@ function SwipeableNotificationItem({ notification, onDismiss, onSelectDeal }) {
         <div className="flex items-start justify-between gap-3 mb-2">
           <div className="flex items-center gap-2">
             <span className="p-1 rounded-md bg-[#C2603F]/10 text-[#C2603F]">
-              <Flame className="w-4 h-4" />
+              <Tag className="w-4 h-4" />
             </span>
             <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#C2603F] text-white font-mono shadow-sm">
               {notification.dealTag || 'DEAL BROADCAST'}

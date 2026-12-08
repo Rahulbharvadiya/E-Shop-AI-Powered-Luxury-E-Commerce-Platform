@@ -76,7 +76,7 @@ const SUB_PRODUCT_TRIGGERS = [
     title: 'Designer Sneakers & Collector Footwear',
     clarifications: [
       '👟 Nike Air Jordan 1 Chicago Lost & Found',
-      '🔥 Adidas Samba OG Classic Leather',
+      '👟 Adidas Samba OG Classic Leather',
       '👟 New Balance 990v6 Made in USA',
       '💰 Under ₹15,000 Sneakers'
     ]
@@ -518,7 +518,7 @@ export async function chatConcierge(userId, userMessage, sessionId) {
       followUpQuestions = [
         `⭐ Best Value in ${matchedCategory.name}`,
         `💰 Alternative Items Under ₹${maxBudget.toLocaleString()}`,
-        `🔥 Highest Discounts in ${matchedCategory.name}`
+        `🏷️ Highest Discounts in ${matchedCategory.name}`
       ];
     } else {
       const budgetNote = maxBudget ? ` under ₹${maxBudget.toLocaleString()}` : '';
@@ -538,7 +538,7 @@ export async function chatConcierge(userId, userMessage, sessionId) {
 
     reply = `Here are our top **Recommended** authentic products from **${matchedBrand}**:`;
     followUpQuestions = [
-      `🔥 Show ${matchedBrand} with Highest Discounts`,
+      `🏷️ Show ${matchedBrand} with Highest Discounts`,
       `⭐ Show Top-Rated ${matchedBrand} Item`,
       `📱 Compare ${matchedBrand} with Alternatives`
     ];
@@ -598,7 +598,7 @@ export async function chatConcierge(userId, userMessage, sessionId) {
       followUpQuestions = [
         '💰 Filter by budget / price range',
         '⭐ Show top-rated buyer favorites',
-        '🔥 Check highest discounts'
+        '🏷️ Check highest discounts'
       ];
     } else {
       matchedProducts = await Product.find({ active: true, isFeatured: true })

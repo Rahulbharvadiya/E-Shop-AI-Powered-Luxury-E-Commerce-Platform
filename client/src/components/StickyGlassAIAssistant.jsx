@@ -6,7 +6,7 @@ import {
 import { useAuthStore } from '../stores/useAuthStore';
 
 const QUICK_PROMPTS = [
-  '🔥 Show Mega Discounts',
+  '🏷️ Show Mega Discounts',
   '📱 Best phones under ₹30,000',
   '👟 Top rated luxury footwear',
   '🎧 Noise cancelling wireless audio',
@@ -26,7 +26,7 @@ export default function StickyGlassAIAssistant({ onSelectProduct }) {
         '👟 Trending Sneakers & Kicks',
         '📱 5G Flagship Smartphones',
         '💻 MacBook Air & Gaming Laptops',
-        '🔥 Mega Discounts (40%+ OFF)'
+        '🏷️ Mega Discounts (40%+ OFF)'
       ]
     }
   ]);

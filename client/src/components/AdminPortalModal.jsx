@@ -4,7 +4,7 @@ import {
   Plus, Trash2, CheckCircle, Clock, Truck, Check, AlertTriangle, 
   RefreshCw, DollarSign, Users, ChevronLeft, ChevronRight, Send,
   Image as ImageIcon, BarChart3, Edit3, ShieldAlert, ShieldCheck,
-  Sliders, Layers, MessageSquare, Star, Copy, ExternalLink, Eye, Flame, Ticket
+  Sliders, Layers, MessageSquare, Star, Copy, ExternalLink, Eye, Ticket
 } from 'lucide-react';
 import { useAuthStore } from '../stores/useAuthStore';
 

@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { ChevronLeft, ChevronRight, Sparkles, ArrowRight, Flame } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Sparkles, ArrowRight, Tag } from 'lucide-react';
 
 export default function AutoBannerCarousel({ onSelectCategory, onSelectProductSlug }) {
   const [banners, setBanners] = useState([]);
@@ -94,7 +94,7 @@ export default function AutoBannerCarousel({ onSelectCategory, onSelectProductSl
           {/* Discount Badge in Brick Red */}
           <div className="inline-flex items-center gap-2 mb-3">
             <span className="badge-discount inline-flex items-center gap-1.5 text-[11px] font-bold uppercase rounded-[4px] px-2.5 py-1 bg-[#A63D2F] text-white">
-              <Flame className="w-3.5 h-3.5 fill-white text-white" />
+              <Tag className="w-3.5 h-3.5 text-white" />
               <span>{currentBanner.discountTag || currentBanner.discountText || 'LIMITED EXCLUSIVE DEAL'}</span>
             </span>
           </div>

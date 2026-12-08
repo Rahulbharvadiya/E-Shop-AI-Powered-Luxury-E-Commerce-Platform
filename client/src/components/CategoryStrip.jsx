@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Sparkles, Flame, Tag } from 'lucide-react';
+import { Sparkles, Tag } from 'lucide-react';
 
 const FALLBACK_CAT_IMG = 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300';
 
@@ -49,8 +49,8 @@ export default function CategoryStrip({ activeCategory, onSelectCategory, onFilt
           onClick={onFilterMegaDiscounts}
           className="btn-pulsate-discount py-2.5 px-5 rounded-[6px] flex items-center gap-2 text-xs sm:text-sm font-bold shadow-md cursor-pointer transition-transform active:scale-95 uppercase tracking-wider text-white"
         >
-          <Flame className="w-4 h-4 fill-white text-white" />
-          <span>🔥 Mega Discounts (30%+ OFF)</span>
+          <Tag className="w-4 h-4 text-white" />
+          <span>Mega Discounts (30%+ OFF)</span>
         </button>
       </div>
 

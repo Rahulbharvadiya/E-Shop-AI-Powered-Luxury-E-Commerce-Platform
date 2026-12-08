@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { io } from 'socket.io-client';
-import { 
-  Filter, Search, X, Sparkles, SlidersHorizontal, 
-  ArrowUpDown, Flame, PackageCheck, AlertCircle, ShoppingBag, Heart
+import {
+  Filter, Search, X, Sparkles, SlidersHorizontal,
+  ArrowUpDown, Tag, PackageCheck, AlertCircle, ShoppingBag, Heart
 } from 'lucide-react';
 
 // Zustand Stores
@@ -81,7 +81,7 @@ export default function App() {
         .then(data => {
           if (data.success && data.data) setCategories(data.data);
         })
-        .catch(() => {});
+        .catch(() => { });
     });
 
     socket.on('banners_updated', () => {
@@ -116,7 +116,7 @@ export default function App() {
           setCategories(data.data);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   // Fetch Catalog Products dynamically based on applied filters
@@ -185,7 +185,7 @@ export default function App() {
         .then(data => {
           if (data.success && data.data) setSelectedProduct(data.data);
         })
-        .catch(() => {});
+        .catch(() => { });
     }
   };
 
@@ -201,12 +201,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#FAF6EF] text-[#1F2421] flex flex-col selection:bg-[#C2603F] selection:text-white relative font-sans">
-      
+
       {/* Real-time Broadcast Toast in Classic Forest Green & Gold Style */}
       {toastNotification && (
         <div className="fixed top-24 right-5 z-50 max-w-sm bg-[#1E3A34] border border-[#B8935A]/50 text-[#FAF6EF] p-4 rounded-[6px] shadow-classic animate-slide-left flex items-start gap-3">
           <div className="p-2 rounded-[6px] bg-[#C2603F]/20 text-[#C2603F] shrink-0 font-bold">
-            <Flame className="w-5 h-5 fill-[#C2603F]" />
+            <Tag className="w-5 h-5" />
           </div>
           <div className="flex-1">
             <span className="text-[10px] font-bold uppercase tracking-wider text-[#B8935A] font-sans">
@@ -253,7 +253,7 @@ export default function App() {
         onSelectProductSlug={handleSelectBannerProduct}
       />
 
-      {/* 2. Visual Category Boxes with pulsating "🔥 Mega Discounts" button */}
+      {/* 2. Visual Category Boxes with pulsating "Mega Discounts" button */}
       <CategoryStrip
         activeCategory={selectedCategory}
         onSelectCategory={(slug) => {
@@ -266,7 +266,7 @@ export default function App() {
 
       {/* 3. Main Catalog Section with Responsive Left Sidebar Filter */}
       <section id="catalog-section" className="w-full max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-10 mt-10 mb-20 flex-1 scroll-mt-28">
-        
+
         {/* Active Filter Indicator Bar & Mobile Toggle */}
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-4 border-b border-[#E7DFD2]">
           <div className="flex items-center gap-3">
@@ -298,11 +298,10 @@ export default function App() {
             {wishlistIds.length > 0 && (
               <button
                 onClick={() => setShowWishlistOnly(!showWishlistOnly)}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border transition-all cursor-pointer ${
-                  showWishlistOnly
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-[6px] border transition-all cursor-pointer ${showWishlistOnly
                     ? 'bg-[#1E3A34] text-[#FAF6EF] font-bold border-[#1E3A34]'
                     : 'bg-[#FFFFFF] text-[#6B665E] border-[#E7DFD2] hover:text-[#1F2421] hover:border-[#B8935A]'
-                }`}
+                  }`}
               >
                 <Heart className={`w-3.5 h-3.5 ${showWishlistOnly ? 'fill-[#FAF6EF]' : ''}`} />
                 <span>Wishlist ({wishlistIds.length})</span>
